@@ -25,7 +25,6 @@ The database contains the following tables:
 | `company_id`       | A unique ID for the company.                 |
 | `valuation`        | Company value in US dollars.                 |
 | `funding`          | The amount of funding raised in US dollars.  |
-| `select_investors` | A list of key investors in the company.      |
 
 ## industries
 | Column       | Description                                  |
